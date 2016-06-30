@@ -1,1 +1,1 @@
-Welcome to the uglymol wiki!
+# F.A.Q.
