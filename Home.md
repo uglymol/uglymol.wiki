@@ -1,24 +1,5 @@
 # F.A.Q.
 
-### Can I have pretty molecular graphics?
-
-Yes, but not in UglyMol. Try other web-based macromolecular viewers:
-* [3Dmol](https://github.com/3dmol/3Dmol.js),
-* [NGL](https://github.com/arose/ngl),
-* [jsmol](http://wiki.jmol.org/index.php/JSmol),
-* [pv](https://github.com/biasmv/pv),
-* [GLmol](https://github.com/biochem-fan/GLmol).
-
-And if you don't mind Java applets, also:
-* [AstexViewer](http://openastexviewer.net/) -- good for viewing electron density!
-* [JMol](http://www.jmol.org/).
-
-### Where is a menu in the viewer?
-
-It could be added, either to UglyMol itself or to a web app that embeds UglyMol.
-The current keyboard driven approach is inspired
-by excellent [AtomEye](http://li.mit.edu/A/Graphics/A/) viewer.
-
 ### Why sulphur color is different than in Coot?
 
 Mimicking Coot makes switching between desktop and browser easier,
@@ -35,3 +16,20 @@ in a few details:
   the mouse when the button is pressed. Otherwise it is interpreted as panning.
 
 * We use Shift-I for "rocking", not Ctrl-R.
+
+### Can I have pretty molecular graphics?
+
+Not in UglyMol, but you have plenty of alternatives - [our recommendations are here](/MolecularViewers).
+
+### Why no menu in the viewer?
+
+It could be added, either to UglyMol itself or to a web app that embeds UglyMol.
+We need to gather more feedback what people think.
+
+The current keyboard driven approach is inspired
+by excellent [AtomEye](http://li.mit.edu/A/Graphics/A/) viewer.
+
+### What electron density map format should I use?
+
+This may change soon. Currently we support CCP4 maps in mode 2 (the most popular mode) and DSN6 format.
+We'd like to add read directly MTZ files, and support also CCP4 maps in mode 0 (4x smaller files).
