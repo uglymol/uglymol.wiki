@@ -11,10 +11,10 @@ Recommended (they have limited support for el. den. maps):
 
 Also important (with less features, but smaller in size):
 * [GLmol](https://github.com/biochem-fan/GLmol) -
-  the first WebGL viewer, from 2012. Many newer ones are based on it -
+  the first WebGL viewer, started in 2012. Many newer ones are based on it -
   [iview](http://istar.cse.cuhk.edu.hk/iview/), [icn3d](https://github.com/ncbi/icn3d), partly 3Dmol,
-* [pv](https://github.com/biasmv/pv) - another early take - from 2013.
+* [pv](https://github.com/biasmv/pv) - started in 2013 (the second one chronologically?). Unlike almost all others, doesn't use three.js. 
 
 And if you don't mind Java applets:
-* [AstexViewer](http://openastexviewer.net/) -- good for viewing electron density,
-* [JMol](http://www.jmol.org/) -- one of the most popular desktop viewers works also as an applet.
+* [AstexViewer](http://openastexviewer.net/) - good for viewing electron density,
+* [JMol](http://www.jmol.org/) - one of the most popular desktop viewers works also as an applet.
