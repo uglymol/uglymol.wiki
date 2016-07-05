@@ -31,8 +31,7 @@ by the excellent [AtomEye](http://li.mit.edu/A/Graphics/A/) viewer.
 
 ### What electron density map format should I use?
 
-This may change soon. Currently we support CCP4 maps in mode 2 (the most popular mode) and DSN6 format.
-We'd like to add read directly MTZ files, and support also CCP4 maps in mode 0 (4x smaller files).
+We have a [separate wiki page about this](https://github.com/uglymol/uglymol/wiki/ccp4-dsn6-mtz).
 
 ### How to add it to my website?
 
