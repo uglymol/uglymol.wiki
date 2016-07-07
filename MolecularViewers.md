@@ -16,7 +16,7 @@ Also important (generally less features):
   Many newer ones are based on it -
   [iview](http://istar.cse.cuhk.edu.hk/iview/), [icn3d](https://github.com/ncbi/icn3d), partly 3Dmol,
 * [pv](https://github.com/biasmv/pv) - started in 2013 (the second one chronologically?). Unlike most of others, doesn't use three.js,
-* [molmil](https://github.com/gjbekker/molmil) - new development from PDBj, no dependencies, can show el.den. maps.
+* [molmil](https://github.com/gjbekker/molmil) - new, interesting development from PDBj. No dependencies. Can show el.den. maps.
 
 And if you don't mind Java applets:
 * [AstexViewer](http://openastexviewer.net/) - good for viewing electron density,
