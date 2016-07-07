@@ -46,13 +46,13 @@ Note that two map files (normal and diff) are needed instead of a single MTZ fil
 
 |PDBID|space group|num. refl.| SF CIF |  MTZ   |small MTZ|CCP4 (EDS)|CCP4 (coot)|CCP4 (m.0)|  DSN6  |
 |-----|-----------|----------|--------|--------|---------|----------|-----------|----------|--------|
-|1MRU |P 1 21 1   |  14335   | 564    | 788    |         |   2396   |  788      |    200   |   596  |
+|1MRU |P 1 2₁ 1   |  14335   | 564    | 788    |         |   2396   |  788      |    200   |   596  |
 |same |gzipped    |          | 160    | 548    |         |   1700   |  728      |    160   |   272  |
-|1JZ8 |P 21 21 21 |          |        |        |         |          |           |          |        |
+|1JZ8 |P 2₁ 2₁ 2₁ |          |        |        |         |          |           |          |        |
 |same |gzipped    |          |        |        |         |          |           |          |        |
-|4ZHD |P 41 21 2  |          |        |        |         |          |           |          |        |
+|4ZHD |P 4₁ 2₁ 2  |          |        |        |         |          |           |          |        |
 |same |gzipped    |          |        |        |         |          |           |          |        |
 |2V01 |P 1        |          |        |        |         |          |           |          |        |
 |same |gzipped    |          |        |        |         |          |           |          |        |
-|3TWY |P 32 2 1   |          |        |        |         |          |           |          |        |
+|3TWY |P 3₂ 2 1   |          |        |        |         |          |           |          |        |
 |same |gzipped    |          |        |        |         |          |           |          |        |
