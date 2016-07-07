@@ -13,8 +13,9 @@ Nat Echols implemented it in xtal.js (and thus it landed in UglyMol) because it'
 The format defines how the bytes are scaled to get the real values.
 
 ### CCP4/MRC map - mode 2
-The most popular map format. Grid points are set as 4-byte floats, so the map size can be 4 times larger than DSN6. But the format may include *symmetry records*, so the map for the whole unit cell may be written as 1/Nth of the grid points in the cell and N symmetry records.
+The most popular map format. Grid points are set as 4-byte floats, so the map size can be 4 times larger than DSN6. But the format may include *symmetry records*, so the map for the whole unit cell may be written as 1/Nth of the grid points in the cell and N symmetry records. 
 That's how it is written when you open MTZ file in Coot and do File > Export Map.
+It less portable, though, because many programs ignore the symmetry transformations.
 
 ### CCP4/MRC map - mode 0
 
@@ -33,8 +34,25 @@ I haven't seen any JavaScript implementation handling modes other than 2 and 0.
 
 ## Size comparison
 
-TODO: take a few PDBs and make a table of files sizes of MTZ, CCP4 and DSN6 files.
+I didn't want to overdo it, so I picked only a few examples, without any key. I used:
+* MTZ, CCP4 and DSN6 maps from [EDS](http://eds.bmc.uu.se/eds/),
+* used Coot and mapmode2to0 to convert the MTZ file to CCP4 files with symmetry operations, as as described above,
+* and used CCP4 *cad* to make the MTZ file smaller - leaving only h,k,l and 4 columns used for maps.
+* and, finally, I gzipped all the files to see compressed sizes.
 
-|PDBID | SF CIF | normal MTZ | small MTZ | CCP4 (EDS) | CCP4 M2 | CCP4 M0 | O map (EDS) |
-|------|--------|------------|-----------|------------|---------|---------|-------------|
-|1mru  |        |            |           |            |         |         |             |
+SF CIF files (from PDB) are shown just for comparison.
+Sizes are in kB.
+Note that two map files (normal and diff) are needed instead of a single MTZ file.
+
+|PDBID|space group|num. refl.| SF CIF |normal MTZ| small MTZ |CCP4 (EDS)|CCP4 (coot) |CCP4 (mode_0)|DSN6 (EDS)|
+|-----|-----------|----------|--------|----------|-----------|----------|------------|-------------|----------|
+|1MRU |P 1 21 1   |  14335   | 564    | 788      |           |   2396   |  788       |    200      |   596    |
+|same |gzipped    |          | 160    | 548      |           |   1700   |  728       |    160      |   272    |
+|1JZ8 |P 21 21 21 |          |        |          |           |          |            |             |          |
+|same |gzipped    |          |        |          |           |          |            |             |          |
+|4ZHD |P 41 21 2  |          |        |          |           |          |            |             |          |
+|same |gzipped    |          |        |          |           |          |            |             |          |
+|2V01 |P 1        |          |        |          |           |          |            |             |          |
+|same |gzipped    |          |        |          |           |          |            |             |          |
+|3TWY |P 32 2 1   |          |        |          |           |          |            |             |          |
+|same |gzipped    |          |        |          |           |          |            |             |          |
