@@ -44,15 +44,15 @@ SF CIF files (from PDB) are shown just for comparison.
 Sizes are in kB.
 Note that two map files (normal and diff) are needed instead of a single MTZ file.
 
-|PDBID|space group|num. refl.| SF CIF |normal MTZ| small MTZ |CCP4 (EDS)|CCP4 (coot) |CCP4 (mode_0)|DSN6 (EDS)|
-|-----|-----------|----------|--------|----------|-----------|----------|------------|-------------|----------|
-|1MRU |P 1 21 1   |  14335   | 564    | 788      |           |   2396   |  788       |    200      |   596    |
-|same |gzipped    |          | 160    | 548      |           |   1700   |  728       |    160      |   272    |
-|1JZ8 |P 21 21 21 |          |        |          |           |          |            |             |          |
-|same |gzipped    |          |        |          |           |          |            |             |          |
-|4ZHD |P 41 21 2  |          |        |          |           |          |            |             |          |
-|same |gzipped    |          |        |          |           |          |            |             |          |
-|2V01 |P 1        |          |        |          |           |          |            |             |          |
-|same |gzipped    |          |        |          |           |          |            |             |          |
-|3TWY |P 32 2 1   |          |        |          |           |          |            |             |          |
-|same |gzipped    |          |        |          |           |          |            |             |          |
+|PDBID|space group|num. refl.| SF CIF |  MTZ   |small MTZ|CCP4 (EDS)|CCP4 (coot)|CCP4 (m.0)|  DSN6  |
+|-----|-----------|----------|--------|--------|---------|----------|-----------|----------|--------|
+|1MRU |P 1 21 1   |  14335   | 564    | 788    |         |   2396   |  788      |    200   |   596  |
+|same |gzipped    |          | 160    | 548    |         |   1700   |  728      |    160   |   272  |
+|1JZ8 |P 21 21 21 |          |        |        |         |          |           |          |        |
+|same |gzipped    |          |        |        |         |          |           |          |        |
+|4ZHD |P 41 21 2  |          |        |        |         |          |           |          |        |
+|same |gzipped    |          |        |        |         |          |           |          |        |
+|2V01 |P 1        |          |        |        |         |          |           |          |        |
+|same |gzipped    |          |        |        |         |          |           |          |        |
+|3TWY |P 32 2 1   |          |        |        |         |          |           |          |        |
+|same |gzipped    |          |        |        |         |          |           |          |        |
