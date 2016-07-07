@@ -7,7 +7,7 @@ I haven't spent a lot of time with these program, so take my comments below with
 Recommended (all have some support for el. den. maps):
 * [NGL](https://github.com/arose/ngl) - rich UI and plenty of features,
 * [3Dmol](https://github.com/3dmol/3Dmol.js) - also a lot of features, smaller and faster, full-featured API,
-* [JSmol](http://wiki.jmol.org/index.php/JSmol) - JMol translated to JS, different technology - no WebGL, 
+* [JSmol](http://wiki.jmol.org/index.php/JSmol) - JMol translated to JavaScript (no WebGL), the most popular viewer on the web.
 
 Also important (generally less features):
 * [GLmol](https://github.com/biochem-fan/GLmol) -
