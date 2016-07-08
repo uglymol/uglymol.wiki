@@ -54,21 +54,20 @@ Notes:
   that can be expanded by symmetry records.
 * Grid spacing (sampling interval) depends somewhat on the program used to generate the map.
 
-SF CIF files (from PDB) are shown just for comparison.
 Sizes are in kB.
 
-|PDBID|space group|num. refl.| SF CIF |  MTZ   |small MTZ|CCP4 (EDS)|CCP4 (coot)|CCP4 (m.0)| DSN6|
-|-----|-----------|----------|--------|--------|---------|----------|-----------|----------|-----|
-|1MRU | P12₁1     |  14335   |  564   |   788  |         |   2396   |    788    |    200   |  596|
-|same | gzipped   |          |  160   |   548  |         |   1700   |    728    |    160   |  272|
-|1JZ8 | P2₁2₁2₁   | 794899   |        | 43480  |         |          |  46072    |  11520   |26384|
-|same | gzipped   |          |        | 30068  |         |          |  42616    |   7164   |18664|
-|2V01 | P1        |   8219   |  324   |   456  |         |          |    476    |    120   |  652|
-|same | gzipped   |          |   60   |   312  |         |          |    440    |     60   |  228|
-|3TWY | P3₂21     |  28339   | 3040   |  1556  |         |          |   1748    |    440   | 2284|
-|same | gzipped   |          |  672   |  1076  |         |          |   1604    |    168   | 1472|
-|4ZHD | P4₁2₁2    |  50214   | 6820   |  2752  |         |   7776   |   2484    |    624   | 2244|
-|same | gzipped   |          | 1432   |  1924  |         |   1868   |   2308    |    316   | 1436|
+|PDBID|space group|num. refl.|  MTZ   |small MTZ|CCP4 (EDS)|CCP4 (coot)|CCP4 (m.0)| DSN6|
+|-----|-----------|----------|--------|---------|----------|-----------|----------|-----|
+|1MRU | P12₁1     |  14335   |   788  |         |   2396   |    788    |    200   |  596|
+|same | gzipped   |          |   548  |         |   1700   |    728    |    160   |  272|
+|1JZ8 | P2₁2₁2₁   | 794899   | 43480  |         |          |  46072    |  11520   |26384|
+|same | gzipped   |          | 30068  |         |          |  42616    |   7164   |18664|
+|2V01 | P1        |   8219   |   456  |         |          |    476    |    120   |  652|
+|same | gzipped   |          |   312  |         |          |    440    |     60   |  228|
+|3TWY | P3₂21     |  28339   |  1556  |         |          |   1748    |    440   | 2284|
+|same | gzipped   |          |  1076  |         |          |   1604    |    168   | 1472|
+|4ZHD | P4₁2₁2    |  50214   |  2752  |         |   7776   |   2484    |    624   | 2244|
+|same | gzipped   |          |  1924  |         |   1868   |   2308    |    316   | 1436|
 
 
 Conclusions:
