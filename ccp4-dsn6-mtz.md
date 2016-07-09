@@ -48,9 +48,10 @@ Notes:
 * Two map files (normal and diff) are needed in place of a single MTZ file.
 * The size of MTZ depends on the columns included.
   MTZ files from EDS have 14 columns, from PDB\_REDO - 13 columns.
-* EDS (DATAMAN?) and [PDBj](http://pdbj.org/edmapViewer_molmil?pdbid=4ZHD)
-  generate CCP4 maps around the molecule,
-  clipper/coot - for (the smallest?) part of the grid
+* EDS (DATAMAN?) and [PDBj](http://pdbj.org/edmapViewer_molmil?pdbid=4ZHD),
+  as well as popular fft+mapmask combo
+  generate CCP4 maps around the molecule.
+  Clipper/coot - maps for (the smallest?) part of the grid
   that can be expanded by symmetry records.
 * Grid spacing (sampling interval) depends somewhat on the program used to generate the map.
 
@@ -72,13 +73,11 @@ Sizes are in kB.
 
 Conclusions:
 
-* It matters what program is used to make a CCP4 map.
-
 * Do not bother compressing 4-byte-float maps that are not redundant.
   For instance, 4ZHD CCP4/coot map is 2484, 2308, 2352 and 2276kb
   for uncompressed, gzipped, bzip2-ed and xz-ed files.
 
-* Brick layout of the DSN6 format (each brick has 8x8x8 grid points)
+* Brick layout of the DSN6 format (each brick has 8x8x8 points)
   can make it harder to compress.
 
 * Maybe we do not need so many grid points? (but I'm not going to look into it)
