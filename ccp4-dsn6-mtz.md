@@ -9,7 +9,9 @@ Probably the best choice - almost all crystallographic programs nowadays can cal
 But as of today (2016-07-05) no web apps can handle it, so we are yet to see what will be the performance of map calculation in the browser (but probably good enough).
 
 ### DSN6 / O maps
-Old and rarely used today, but O maps are still available from the Electron Density Server.
+Rarely used today, but O maps are still available from the Electron Density Server.
+It has brick layout (each brick has 8x8x8 points) that would make
+downloading of individual tiles easy if this was economical.
 Nat Echols implemented it in xtal.js (and thus it landed in UglyMol) because it's small - only 1 byte per grid point.
 The format defines how the bytes are scaled to get the real values.
 
@@ -21,13 +23,16 @@ That's how it is written when you open MTZ file in Coot and do File > Export Map
 It's less portable, though, because many programs ignore the symmetry transformations.
 
 ### CCP4/MRC map - mode 0
-Like mode 2, but grid values are given as bytes - signed chars. In MX such maps are widely used only for 0/1 masks.
-While this format has been supported by Clipper and therefore by Coot and CCP4MG for years,
-no-one was using it and, [until recently](https://github.com/pemsley/coot/issues/15), Clipper was reading the data as unsigned values.
+Like mode 2, but grid values are given as bytes - signed chars.
+In MX such maps are widely used only for 0/1 masks.
+Therefore the format documentation doesn't discuss how to scale the map to the -128..127 range.
 
-If downloading normal (mode 2) CCP4 map is too slow, you may convert them to mode 0 using
+We wrote a script
 [mapmode2to0](https://github.com/uglymol/uglymol/blob/master/tools/mapmode2to0)
-(we're still testing it)
+to converts maps in mode 2 to mode 0. It scales the values linearly: minimum -> -128, maximum -> 127.
+Programs other then UglyMol won't scale it back, but the values relative to rmsd should be correct.
+Note: only [recent versions](https://github.com/pemsley/coot/issues/15)
+of Coot and CCP4MG read these files correctly.
 
 ### CCP4/MRC map - other modes
 Not used in macromolecular crystallography, but other communities have interested in it,
@@ -48,19 +53,24 @@ Notes:
 * Two map files (normal and diff) are needed in place of a single MTZ file.
 * The size of MTZ depends on the columns included.
   MTZ files from EDS have 14 columns, from PDB\_REDO - 13 columns.
-* EDS (DATAMAN?) and [PDBj](http://pdbj.org/edmapViewer_molmil?pdbid=4ZHD),
+* EDS and [PDBj](http://pdbj.org/edmapViewer_molmil?pdbid=4ZHD),
   as well as popular fft+mapmask combo
   generate CCP4 maps around the molecule.
-  Clipper/coot - maps for (the smallest?) part of the grid
+  Clipper/coot - maps for the smallest part of the grid
   that can be expanded by symmetry records.
-* Grid spacing (sampling interval) depends somewhat on the program used to generate the map.
+* Grid spacing (sampling interval) depends on the program used to generate the map,
+  but both Coot/Clipper and EDS produce files with similar sampling.
+  Clipper by default,
+in [clipper::Grid_sampling::init](http://www.ysbl.york.ac.uk/~cowtan/clipper/doc/classclipper_1_1Grid__sampling.html#a61d677620e87144d700497211b3b4ca5),
+  picks the fastest to FFT spacings between resol/3 and resol/6.
+  I haven't checked what other programs do.
 
 Sizes are in kB.
 
 |PDBID|space group|num. refl.|  MTZ   |small MTZ|CCP4 (EDS)|CCP4 (coot)|CCP4 (m.0)| DSN6|
 |-----|-----------|---------:|-------:|--------:|---------:|----------:|---------:|----:|
-|1MRU | P12₁1     |  14335   |   788  |    396  |    2396  |    788    |    200   |  596|
-|     | gzipped   |          |   548  |    228  |    1700  |    728    |    160   |  272|
+|1MRU | P12₁1     |  14335   |   788  |    396  |    2052  |    788    |    200   |  596|
+|     | gzipped   |          |   548  |    228  |     404  |    728    |    160   |  272|
 |1JZ8 | P2₁2₁2₁   | 794899   | 43480  |  21740  |  102696  |  46072    |  11520   |26384|
 |     | gzipped   |          | 30068  |  12908  |   27240  |  42616    |   7164   |18664|
 |2V01 | P1        |   8219   |   456  |    228  |    2356  |    476    |    120   |  652|
@@ -73,12 +83,15 @@ Sizes are in kB.
 
 Conclusions:
 
-* Do not bother compressing 4-byte-float maps that are not redundant.
+* Do not bother compressing 4-byte-float maps from clipper/coot.
   For instance, 4ZHD CCP4/coot map is 2484, 2308, 2352 and 2276kb
   for uncompressed, gzipped, bzip2-ed and xz-ed files.
 
-* Brick layout of the DSN6 format (each brick has 8x8x8 points)
-  can make it harder to compress.
+* On the other hand, CCP4 maps from EDS compress surprisingly well.
+  Checking distribution of all values in the file:
+  `hexdump -v -s1024 -e '/4 "%+f\n"' 4zhd.ccp4 | sort -n | uniq -c`
+  shows that in this case there are only 188 distinct values,
+  so the content of this map is probably identical to DSN6 map.
 
 * Maybe we do not need so many grid points? (but I'm not going to look into it)
 
