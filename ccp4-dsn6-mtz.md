@@ -84,8 +84,8 @@ Sizes are in kB.
 Conclusions:
 
 * Do not bother compressing 4-byte-float maps from clipper/coot.
-  For instance, 4ZHD CCP4/coot map is 2484, 2308, 2352 and 2276kb
-  for uncompressed, gzipped, bzip2-ed and xz-ed files.
+  For instance, a map for 4ZHD is 2484, 2308, 2352 and 2276kb
+  for uncompressed, gzipped, bzip2-ed and xz-ed file, correspondingly.
 
 * On the other hand, CCP4 maps from EDS compress surprisingly well.
   Checking distribution of all values in the file:
