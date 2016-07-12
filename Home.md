@@ -49,5 +49,7 @@ The project is in early stage - let us know if something doesn't work.
 - Clone or download it [from Github](https://github.com/uglymol/uglymol),
 - `npm install` in the uglymol directory grabs all dependencies,
 - `npm run download-data` downloads files used in examples and tests,
-- after editing files in `src/` check if dev.html still works (if you want to run it in Chrome as `file://` you need to start the browser with option `--allow-file-access-from-files`),
+- after editing files in `src/` check if dev.html still works, either accessing it through `file://` or through local server (`npm start`). The former doesn't work in some browsers. In Chrome it works only if the browser is started with option `--allow-file-access-from-files`,
 - `npm run build` will run eslint, tests, concatate and minify files.
+- to update uglymol website - [clone it](https://github.com/uglymol/uglymol.github.io) and run:
+  `tools/web.sh /path/to/uglymol.github.io`.
