@@ -17,6 +17,8 @@ in a few details:
 
 * We use Shift-I for "rocking", not Ctrl-R.
 
+Of course, a lot of features and rendering details is simply not implemented in UglyMol.
+
 ### Can I have pretty molecular graphics?
 
 Not in UglyMol, but you have plenty of alternatives - [our recommendations are here](/MolecularViewers).
