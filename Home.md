@@ -53,5 +53,6 @@ The project is in early stage - let us know if something doesn't work.
 - `npm run download-data` downloads files used in examples and tests,
 - after editing files in `src/` check if dev.html still works, either accessing it through `file://` or through local server (`npm start`). The former doesn't work in some browsers. In Chrome it works only if the browser is started with option `--allow-file-access-from-files`,
 - `npm run build` will run eslint, tests, concatate and minify files.
+- if any of the benchmarks in the `perf/` directory are relevant, run them before and after the changes. Either from the command line (`node perf/file.js`) or in a browser ([perf.html](https://uglymol.github.io/perf.html)).
 - to update uglymol website - [clone it](https://github.com/uglymol/uglymol.github.io) and run:
   `tools/web.sh /path/to/uglymol.github.io`.
