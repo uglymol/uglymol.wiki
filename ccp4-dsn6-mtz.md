@@ -56,8 +56,7 @@ Notes:
 * EDS and [PDBj](http://pdbj.org/edmapViewer_molmil?pdbid=4ZHD),
   as well as popular fft+mapmask combo
   generate CCP4 maps around the molecule.
-  Clipper/coot - maps for the smallest part of the grid
-  that can be expanded by symmetry records.
+  Clipper/coot - maps for the asymmetric unit that the viewer can expand by symmetry records.
 * Grid spacing (sampling interval) depends on the program used to generate the map,
   but both Coot/Clipper and EDS produce files with similar sampling.
   Clipper by default,
