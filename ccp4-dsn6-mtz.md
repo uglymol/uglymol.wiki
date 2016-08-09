@@ -69,16 +69,26 @@ Sizes are in kB.
 |PDBID|space group|num. refl.|  MTZ   |small MTZ|CCP4 (EDS)|CCP4 (coot)|CCP4 (m.0)| DSN6|
 |-----|-----------|---------:|-------:|--------:|---------:|----------:|---------:|----:|
 |1MRU | P12₁1     |  14335   |   788  |    396  |    2052  |    788    |    200   |  596|
-|     | gzipped   |          |   548  |    228  |     404  |    728    |    160   |  272|
+|     | gzipped   |          |   548  |    228  |     404* |    728    |    160   |  272|
 |1JZ8 | P2₁2₁2₁   | 794899   | 43480  |  21740  |  102696  |  46072    |  11520   |26384|
-|     | gzipped   |          | 30068  |  12908  |   27240  |  42616    |   7164   |18664|
+|     | gzipped   |          | 30068  |  12908  |   27240* |  42616    |   7164   |18664|
 |2V01 | P1        |   8219   |   456  |    228  |    2356  |    476    |    120   |  652|
-|     | gzipped   |          |   312  |    136  |     208  |    440    |     60   |  228|
+|     | gzipped   |          |   312  |    136  |     208* |    440    |     60   |  228|
 |3TWY | P3₂21     |  28339   |  1556  |    780  |    8124  |   1748    |    440   | 2284|
-|     | gzipped   |          |  1076  |    456  |    1824  |   1604    |    168   | 1472|
+|     | gzipped   |          |  1076  |    456  |    1824* |   1604    |    168   | 1472|
 |4ZHD | P4₁2₁2    |  50214   |  2752  |   1380  |    7776  |   2484    |    624   | 2244|
-|     | gzipped   |          |  1924  |    804  |    1868  |   2308    |    316   | 1436|
+|     | gzipped   |          |  1924  |    804  |    1868* |   2308    |    316   | 1436|
 
+
+\* CCP4 maps from EDS compressed surprisingly well.
+Checking distribution of all values in the file:
+
+    hexdump -v -s1024 -e '/4 "%+f\n"' 4zhd.ccp4 | sort -n | uniq -c
+
+shows that in this case there are only 188 distinct values,
+so they are probably just expanded DSN6 maps.
+Normal ccp4 files with full 4-byte float precision would have
+the same uncompressed size, but bigger compressed size.
 
 Conclusions:
 
@@ -86,12 +96,8 @@ Conclusions:
   For instance, a map for 4ZHD is 2484, 2308, 2352 and 2276kb
   for uncompressed, gzipped, bzip2-ed and xz-ed file, correspondingly.
 
-* On the other hand, CCP4 maps from EDS compress surprisingly well.
-  Checking distribution of all values in the file:
-  `hexdump -v -s1024 -e '/4 "%+f\n"' 4zhd.ccp4 | sort -n | uniq -c`
-  shows that in this case there are only 188 distinct values,
-  so the content of this map is probably identical to DSN6 map.
-
 * Maybe we do not need so many grid points? (but I'm not going to look into it)
 
-* We need to implement reading MTZ files and FFT.
+* If two maps are shown, the smallest map files (1-byte values, only asu) have comparable size with the small mtz file (which is normal mtz but with only necessary columns). Since such map files have reduced precision and are less portable, it'd be better to use mtz files directly.
+
+* Thus we need to implement reading MTZ files and FFT.
