@@ -9,6 +9,8 @@ in a few details:
 * Lines that represent bonds have rounded end caps (by default).
   It just looks better.
 
+[[uglymol-caps.gif]]
+
 * Sulphur is more green - it is hardly different from yellow C in Coot.
 
 * Coot has colors only for H, C, N, O and S - all the rest is in the same
