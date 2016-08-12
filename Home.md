@@ -2,15 +2,14 @@
 
 ### Why sulphur color is different than in Coot?
 
-<img style="float: right;" src="uglymol-caps.gif">
 Mimicking Coot makes switching between desktop and browser easier,
 but it is not the goal in itself. UglyMol intentionally differs from Coot
 in a few details:
 
 * Lines that represent bonds have rounded end caps (by default).
-  It just looks better.
+  It [looks](uglymol-caps.gif) better.
 
-  [[uglymol-caps.gif|float|align=right]]
+  
 
 * Sulphur is more green - it is hardly different from yellow C in Coot.
 
