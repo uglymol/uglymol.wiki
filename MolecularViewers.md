@@ -18,7 +18,7 @@ Also important (generally less features):
   [iview](http://istar.cse.cuhk.edu.hk/iview/), [icn3d](https://github.com/ncbi/icn3d), partly 3Dmol,
 * [pv](https://github.com/biasmv/pv) - started in 2013, lightweight (doesn't use three.js),
 * [molmil](https://github.com/gjbekker/molmil) - new (started in 2015?), interesting development from PDBj. No dependencies. Can show el.den. maps.
-* LiteMol - used by PDBe, yet to be announced as a stand-alone project
+* [LiteMol](https://github.com/dsehnal/LiteMol) - used by PDBe, just announced (08/2016)
 
 And if you don't mind Java applets:
 * [AstexViewer](http://openastexviewer.net/) - good for viewing electron density,
