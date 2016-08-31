@@ -9,8 +9,6 @@ in a few details:
 * Lines that represent bonds have rounded end caps (by default).
   It [looks](uglymol-caps.gif) better.
 
-  
-
 * Sulphur is more green - it is hardly different from yellow C in Coot.
 
 * Coot has colors only for H, C, N, O and S - all the rest is in the same
@@ -23,6 +21,15 @@ in a few details:
 * We use Shift-I for "rocking", not Ctrl-R.
 
 Of course, a lot of features and rendering details is simply not implemented in UglyMol.
+
+### How it differs from other WebGL viewers?
+
+Apart from the look and feel:
+
+* slightly better handling of electron density maps (IMO),
+* keyboard shortcuts instead of menu,
+* orthographic projection only,
+* and lack of many other features that makes the code relatively easy to comprehend.
 
 ### Can I have pretty molecular graphics?
 
