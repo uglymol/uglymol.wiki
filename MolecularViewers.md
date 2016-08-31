@@ -23,9 +23,14 @@ The latest entrants to this saturated marked, both support electron density:
 * [Molmil](https://github.com/gjbekker/molmil) - from PDBj, started in 2015(?). No dependencies. Can show el.den. maps.
 * [LiteMol](https://github.com/dsehnal/LiteMol) - announced by PDBe in 08/2016. In TypeScript.
 
+Worth mentioning:
+
+* [Speck](https://github.com/wwwtyro/speck) - only reads XYZ format, cool ambient occlusion.
+
 And if you don't mind Java applets:
 * [AstexViewer](http://openastexviewer.net/) - good for viewing electron density,
 * [JMol](http://www.jmol.org/) - one of the most popular desktop viewers works also as an applet.
+
 
 ## Size comparison
 
@@ -38,7 +43,7 @@ Note that all sizes are small comparing with [sizes of electron density maps](cc
 | UglyMol  |          | three              |            |
 | xtal.js  |          | three, jquery(-ui) |            |
 | NGL      |          | three              |            |
-| 3DMol    |          | jquery             |            |
+| 3DMol    |      76  | jquery             |        109 |
 | GLMol    |          | three, jquery      |            |
 | pv       |          | gl-matrix          |         45 |
 | Molmil   |          |                    |            |
