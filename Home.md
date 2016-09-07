@@ -24,16 +24,15 @@ Of course, a lot of features and rendering details is simply not implemented in 
 
 ### How it differs from other WebGL viewers?
 
-Apart from the look and feel:
+* General look and feel (in default configuration),
+* in particular, keyboard shortcuts instead of menu
+* and orthographic projection only.
 
-* slightly better handling of electron density maps (IMO),
-* keyboard shortcuts instead of menu,
-* orthographic projection only,
-* and lack of many other features that makes the code relatively easy to comprehend.
+And
 
-### Can I have pretty molecular graphics?
-
-Not in UglyMol, but you have plenty of alternatives - [our recommendations are here](/MolecularViewers).
+* better handling of electron density maps (IMO),
+* but no cartoons, no electrostatic potential surfaces, etc.
+* Finally, it prominently points the user to [other viewers](/MolecularViewers).
 
 ### Why no menu in the viewer?
 
@@ -42,6 +41,11 @@ We need to gather more feedback what people think.
 
 The current keyboard driven approach is inspired
 by the excellent [AtomEye](http://li.mit.edu/A/Graphics/A/) viewer.
+
+### Can I have pretty rendering of the molecules?
+
+The viewer was named UglyMol to stress that this is a non-goal.
+You have [a lot of alternatives](/MolecularViewers).
 
 ### What electron density map format should I use?
 
