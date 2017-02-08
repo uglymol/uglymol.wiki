@@ -40,7 +40,7 @@ Most of the viewers are also small comparing with the size of three.js (122KB as
 | -------- | -------:|--------------------|----------:|
 | pv       |    <45  | gl-matrix          |        45 |
 | Molmil   |     68  | none?              |        68 |
-| UglyMol  |     20  | three              |        95 |
+| UglyMol  |     24  | three              |       100 |
 | 3DMol    |     76  | jquery             |       109 |
 | iCn3D    |     86  | three, jquery      |      ~200?|
 | NGL      |      ?  | three              |       253 |
