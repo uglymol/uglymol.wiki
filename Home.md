@@ -1,5 +1,20 @@
 # F.A.Q.
 
+### How it differs from other WebGL viewers?
+
+* Better handling of electron density maps (IMO).
+* General look and feel (in default configuration).
+* Keyboard shortcuts for almost everything.
+* Orthographic projection only.
+* No cartoons, no electrostatic potential surfaces, etc.
+  ([other viewers](/MolecularViewers) can render other representations).
+
+### Who is using such a thing?
+
+Synchrotrons: ESRF in France and DLS in UK,  
+CCP4,  
+... (feel free to add your institution here if you use it).
+
 ### Why sulphur color is different than in Coot?
 
 Mimicking Coot makes switching between desktop and browser easier,
@@ -22,19 +37,7 @@ in a few details:
 
 Of course, a lot of features and rendering details is simply not implemented in UglyMol.
 
-### How it differs from other WebGL viewers?
-
-* General look and feel (in default configuration),
-* in particular, keyboard shortcuts instead of menu
-* and orthographic projection only.
-
-And
-
-* better handling of electron density maps (IMO),
-* but no cartoons, no electrostatic potential surfaces, etc.
-* Finally, it prominently points the user to [other viewers](/MolecularViewers).
-
-### Why no menu in the viewer?
+### Why the viewer has no menu?
 
 It could be added, either to UglyMol itself or to a web app that embeds UglyMol.
 We need to gather more feedback what people think.
@@ -42,10 +45,9 @@ We need to gather more feedback what people think.
 The current keyboard driven approach is inspired
 by the excellent [AtomEye](http://li.mit.edu/A/Graphics/A/) viewer.
 
-### Can I have pretty rendering of the molecules?
+### Why it is named UglyMol?
 
-The viewer was named UglyMol to stress that this is a non-goal.
-You have [a lot of alternatives](/MolecularViewers).
+To stress that pretty rendering of molecules is a non-goal.
 
 ### What electron density map format should I use?
 
@@ -58,9 +60,9 @@ You only need concatenated file uglymol.js and its only dependency [three.js](ht
 
 If you use npm, `npm i uglymol` should get both (and some extra files).
 
-And you need some HTML - see the examples on [UglyMol website](http://uglymol.github.io/).
+And you need a bit of HTML - see the examples on [UglyMol website](http://uglymol.github.io/).
 
-The project is in early stage - let us know if something doesn't work.
+Let us know if something doesn't work.
 
 ### How to modify UglyMol?
 
