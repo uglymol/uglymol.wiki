@@ -9,6 +9,11 @@
 * No cartoons, no electrostatic potential surfaces, etc.
   ([other viewers](/MolecularViewers) can render other representations).
 
+If you need pretty visualization,
+or if you trust the model and don't need to see the electron density,
+use one of many
+[other viewers](https://github.com/uglymol/uglymol/wiki/MolecularViewers)
+
 ### Who is using such a thing?
 
 Synchrotrons: ESRF in France and DLS in UK,  
