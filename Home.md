@@ -12,7 +12,7 @@
 If you need pretty visualization,
 or if you trust the model and don't need to see the electron density,
 use one of many
-[other viewers](https://github.com/uglymol/uglymol/wiki/MolecularViewers)
+[other viewers](https://github.com/uglymol/uglymol/wiki/MolecularViewers).
 
 ### Who is using such a thing?
 
