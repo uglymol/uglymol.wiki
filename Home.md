@@ -16,9 +16,12 @@ use one of many
 
 ### Who is using such a thing?
 
-Synchrotrons: ESRF in France and DLS in UK,  
-CCP4,  
-... (feel free to add your institution here if you use it).
+* European Synchrotron Radiation Facility in [EXI](https://github.com/ispyb/EXI),
+* Diamond Light Source in [SynchWeb](https://github.com/DiamondLightSource/SynchWeb),
+* CCP4 web services (in jsCoFE)
+* Minor Lab, University of Virginia in [molstack](http://molstack.bioreproducibility.org/)
+
+Let me know if you also use it.
 
 ### Why sulphur color is different than in Coot?
 
