@@ -45,6 +45,28 @@ in a few details:
 
 Of course, a lot of features and rendering details is simply not implemented in UglyMol.
 
+### I do not know Coot. How to use it?
+
+The help panel (press `H` to open) shows how to use mouse and keyboard.
+
+Different programs (PyMol, JMol, Chimera, etc) assign different functions to mouse buttons.
+In UglyMol these are:
+
+    Left = rotate
+    Middle or Ctrl+Left = pan
+    Right = zoom
+    Ctrl+Right = clipping
+    Ctrl+Shift+Right = roll
+    Wheel = σ level
+    Shift+Wheel = diff map σ
+
+Rotating, panning and zooming are basic operations in all viewers.
+*Rolling* is rotating in the plane of the screen.
+*Clipping* refers to the thickness of the visible slab -- other viewers have the same concept of the near and far clipping planes.
+
+The mouse wheel is used for changing the contour level of the electron density maps. It is quite important. Many people like to change it back and forth to get a better sense of the density, which is a volumetric data.
+
+
 ### Why the viewer has no menu?
 
 It could be added, either to UglyMol itself or to a web app that embeds UglyMol.
@@ -68,7 +90,13 @@ You only need concatenated file uglymol.js and its only dependency [three.js](ht
 
 If you use npm, `npm i uglymol` should get both (and some extra files).
 
-And you need a bit of HTML - see the examples on [UglyMol website](http://uglymol.github.io/).
+And you need a bit of HTML/CSS/JS - see the examples on [UglyMol website](http://uglymol.github.io/).
+The JavaScript calls can be as simple as:
+
+    // create a new viewer, the arguments refer to HTML elements in the page
+    V = new UM.Viewer({viewer: "viewer", hud: "hud", help: "help"});
+    // load a molecular model and one or two el. density maps
+    V.load_pdb_and_ccp4_maps("data/1mru.pdb", "data/1mru.map", "data/1mru_diff.map");
 
 Let us know if something doesn't work.
 
