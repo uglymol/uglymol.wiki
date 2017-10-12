@@ -20,6 +20,7 @@ use one of many
 * Diamond Light Source in [SynchWeb](https://github.com/DiamondLightSource/SynchWeb),
 * CCP4 web services (in jsCoFE)
 * Minor Lab, University of Virginia in [molstack](http://molstack.bioreproducibility.org/)
+* King Abdullah University of Science and Technology in [ContaMiner](https://strube.cbrc.kaust.edu.sa/contaminer/)
 
 Let me know if you also use it.
 
