@@ -16,11 +16,13 @@ use one of many
 
 ### Who is using such a thing?
 
-* European Synchrotron Radiation Facility in [EXI](https://github.com/ispyb/EXI),
-* Diamond Light Source in [SynchWeb](https://github.com/DiamondLightSource/SynchWeb),
-* CCP4 web services (in jsCoFE)
-* Minor Lab, University of Virginia in [molstack](http://molstack.bioreproducibility.org/)
-* King Abdullah University of Science and Technology in [ContaMiner](https://strube.cbrc.kaust.edu.sa/contaminer/)
+| organization | application |
+| --- | --- |
+| European Synchrotron Radiation Facility | [EXI](https://github.com/ispyb/EXI) |
+| Diamond Light Source Ltd. | [SynchWeb](https://github.com/DiamondLightSource/SynchWeb) |
+| CCP4 | web services (jsCoFE) |
+| Minor Lab, University of Virginia | [molstack](http://molstack.bioreproducibility.org/) |
+| King Abdullah University of Science and Technology | [ContaMiner](https://strube.cbrc.kaust.edu.sa/contaminer/) |
 
 Let me know if you also use it.
 
