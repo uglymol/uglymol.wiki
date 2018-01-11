@@ -101,7 +101,14 @@ The JavaScript calls can be as simple as:
     // load a molecular model and one or two el. density maps
     V.load_pdb_and_ccp4_maps("data/1mru.pdb", "data/1mru.map", "data/1mru_diff.map");
 
-Let us know if something doesn't work.
+Loading of files is asynchronous. If you'd like to run a command after the files are loaded you need to use callbacks.
+For example:
+
+    V.load_pdb("my.pdb", null, function() {
+      V.recenter([6.31,13.26,52.87], null, 1);
+    });
+
+As you can see the documentation is not extensive, but feel free to ask questions (in Github issues or by email).
 
 ### How to modify UglyMol?
 
