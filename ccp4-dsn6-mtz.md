@@ -9,23 +9,25 @@ Probably the best choice - almost all crystallographic programs nowadays can cal
 But as of today (2016-07-05) no web apps can handle it, so we are yet to see what will be the performance of map calculation in the browser (but probably good enough).
 
 ### DSN6 / O maps
-Rarely used today, but O maps are still available from the Electron Density Server.
-It has brick layout (each brick has 8x8x8 points) that would make
-downloading of individual tiles easy if this was economical.
-Nat Echols implemented it in xtal.js (and thus it landed in UglyMol) because it's small - only 1 byte per grid point.
-The format defines how the bytes are scaled to get the real values.
+Rarely used today.
+The format has brick layout (each brick has 8x8x8 points) that minimizes disk reads
+if the application supports reading of individual tiles.
+Another advantage is small size - only 1 byte per grid point.
+Nat Echols implemented reading DSN6 files in xtal.js; it was inherited by UglyMol.
+Unlike CCP4 mode 0, the format defines how the bytes are scaled to get the real values.
 
 ### CCP4/MRC map - mode 2
 The most popular map format. Grid points are set as 4-byte floats, so the map size can be 4 times larger than DSN6.
 
-But the format may include *symmetry records*, so the map for the whole unit cell may be written as 1/Nth of the grid points in the cell and N symmetry records.
-That's how it is written when you open MTZ file in Coot and do File > Export Map.
-It's less portable, though, because many programs ignore the symmetry transformations.
+On the other hand the format has place for space-group and *symmetry records*,
+so the map for the whole unit cell may be written as 1/Nth of the grid points in the cell and N symmetry records.
+It is written in this way when you open MTZ file in Coot and do File > Export Map.
+Note that some programs ignore the symmetry transformations.
 
 ### CCP4/MRC map - mode 0
 Like mode 2, but grid values are given as bytes - signed chars.
 In MX such maps are widely used only for 0/1 masks.
-Therefore the format documentation doesn't discuss how to scale the map to the -128..127 range.
+To use it for density, we need to scale the map values to the -128..127 range.
 
 We wrote a script
 [mapmode2to0](https://github.com/uglymol/uglymol/blob/master/tools/mapmode2to0)
