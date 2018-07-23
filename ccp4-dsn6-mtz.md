@@ -87,8 +87,8 @@ Checking distribution of all values in the file:
 
     hexdump -v -s1024 -e '/4 "%+f\n"' 4zhd.ccp4 | sort -n | uniq -c
 
-shows that in this case there are only 188 distinct values,
-so they are probably just expanded DSN6 maps.
+shows that the file has only 188 distinct values,
+so it is probably just expanded DSN6 maps.
 Normal ccp4 files with full 4-byte float precision would have
 the same uncompressed size, but bigger compressed size.
 
