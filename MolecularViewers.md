@@ -6,8 +6,8 @@
 (I haven't spent a lot of time with these program, so take my comments below with a grain of salt.)
 
 * [NGL](https://github.com/arose/ngl) - rich UI and plenty of features, now being developed in RCSB,
-* [3Dmol](https://github.com/3dmol/3Dmol.js) - also a lot of features, lightweight, full-featured API,
-* [JSmol](http://wiki.jmol.org/index.php/JSmol) - JMol translated to JavaScript. Works without WebGL. The most popular viewer on the web.
+* [3Dmol](https://github.com/3dmol/3Dmol.js) - lightweight with well-documented API,
+* [JSmol](http://wiki.jmol.org/index.php/JSmol) - JMol translated to JavaScript. Works with and without WebGL. The most popular viewer on the web.
 * [Molmil](https://github.com/gjbekker/molmil) - from PDBj. No dependencies.
 * [LiteMol](https://github.com/dsehnal/LiteMol) - announced by PDBe in 08/2016. Written in TypeScript.
 
@@ -34,13 +34,11 @@ Javascript assets are usually served minified and gzipped, so we only compare th
 
 Note that all sizes are small comparing with [sizes of electron density maps](ccp4-dsn6-mtz).
 
-Most of the viewers are also small comparing with the size of three.js (122KB as of r80, can be reduced by using ES2015 modules and tree-shaking, but not below ~75KB).
-
 | Project  | Net KB  | Major Dependencies | Total KB  |
 | -------- | -------:|--------------------|----------:|
 | pv       |    <45  | gl-matrix          |        45 |
+| UglyMol  |    ~50  |                    |       ~50 |
 | Molmil   |     68  | none?              |        68 |
-| UglyMol  |     24  | three              |       100 |
 | 3DMol    |     76  | jquery             |       109 |
 | iCn3D    |     86  | three, jquery      |      ~200?|
 | NGL      |      ?  | three              |       253 |
