@@ -88,10 +88,7 @@ We have a [separate wiki page about this](https://github.com/uglymol/uglymol/wik
 
 ### How to add it to my website?
 
-You only need concatenated file uglymol.js and its only dependency [three.js](https://github.com/mrdoob/three.js/)
-(version as listed in [package.json](https://github.com/uglymol/uglymol/blob/master/package.json)).
-
-If you use npm, `npm i uglymol` should get both (and some extra files).
+You need one concatenated JS file: uglymol.js. Get it from Github or from NPM.
 
 And you need a bit of HTML/CSS/JS - see the examples on [UglyMol website](http://uglymol.github.io/).
 The JavaScript calls can be as simple as:
