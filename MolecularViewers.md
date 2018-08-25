@@ -1,7 +1,6 @@
 ## Web-based molecular graphics programs
 
-##### that you should use instead of UglyMol
-#### if you need pretty graphics or if you don't care about electron density
+#### that you should use instead of UglyMol if you need pretty graphics or if you don't care about electron density
 
 (I haven't spent a lot of time with these program, so take my comments below with a grain of salt.)
 
