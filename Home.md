@@ -23,6 +23,7 @@ use one of many
 | CCP4 | web services (jsCoFE) |
 | Minor Lab, University of Virginia | [molstack](http://molstack.bioreproducibility.org/) |
 | King Abdullah University of Science and Technology | [ContaMiner](https://strube.cbrc.kaust.edu.sa/contaminer/) |
+| MAX IV Laboratory | FragMAX project manager WebApp |
 
 Let me know if you also use it.
 
