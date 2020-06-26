@@ -81,7 +81,7 @@ by the excellent [AtomEye](http://li.mit.edu/A/Graphics/A/) viewer.
 
 ### Why it is named UglyMol?
 
-To stress that pretty rendering of molecules is a non-goal.
+To stress that pretty rendering is a non-goal.
 
 ### What electron density map format should I use?
 
@@ -105,6 +105,23 @@ For example:
     V.load_pdb("my.pdb", null, function() {
       V.recenter([6.31,13.26,52.87], null, 1);
     });
+
+To use MTZ files, you also need mtz module.
+Get mtz.js and mtz.wasm files either [from npm](https://www.npmjs.com/package/mtz)
+or from [here](https://github.com/uglymol/uglymol.github.io/tree/master/wasm).
+Then you include two scripts:
+
+    <script src="uglymol.js"></script>
+    <script src="wasm/mtz.js"></script>
+
+and after a call to `load_pdb()` add
+
+    GemmiMtz().then(function(Module) {
+      UM.load_maps_from_mtz(Module, V, "data/final.mtz", ['FWT', 'PHWT']);
+    });
+
+The last (optional) argument that is ['FWT', 'PHWT'] above can be a
+list of 2 or 4 column names.
 
 As you can see the documentation is not extensive, but feel free to ask questions (in Github issues or by email).
 
