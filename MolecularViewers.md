@@ -2,13 +2,14 @@
 
 #### that you should use instead of UglyMol if you need pretty graphics or if you don't care about electron density
 
-(I haven't spent a lot of time with these program, so take my comments below with a grain of salt.)
+I haven't spent a lot of time with these program, so take my comments below with a grain of salt.
 
-* [NGL](https://github.com/arose/ngl) - rich UI and plenty of features, now being developed in RCSB,
+* [Mol*](https://github.com/molstar/molstar) - new collaboration between authors of NGL and LiteMol (TypeScript),
+* [NGL](https://github.com/arose/ngl) - rich UI and plenty of features, used on RCSB website,
 * [3Dmol](https://github.com/3dmol/3Dmol.js) - lightweight with well-documented API,
 * [JSmol](http://wiki.jmol.org/index.php/JSmol) - JMol translated to JavaScript. Works with and without WebGL. The most popular viewer on the web.
 * [Molmil](https://github.com/gjbekker/molmil) - from PDBj. No dependencies.
-* [LiteMol](https://github.com/dsehnal/LiteMol) - announced by PDBe in 08/2016. Written in TypeScript.
+* [LiteMol](https://github.com/dsehnal/LiteMol) - announced by PDBe in 2016 (TypeScript).
 
 Also worth knowing about:
 
