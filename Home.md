@@ -20,7 +20,7 @@ use one of many
 | --- | --- |
 | European Synchrotron Radiation Facility | [EXI](https://github.com/ispyb/EXI) |
 | Diamond Light Source Ltd. | [SynchWeb](https://github.com/DiamondLightSource/SynchWeb) |
-| CCP4 | web services (jsCoFE) |
+| CCP4 | [CCP4 Cloud](https://cloud.ccp4.ac.uk/) |
 | Minor Lab, University of Virginia | [molstack](http://molstack.bioreproducibility.org/) |
 | King Abdullah University of Science and Technology | [ContaMiner](https://strube.cbrc.kaust.edu.sa/contaminer/) |
 | MAX IV Laboratory | [FragMAX project manager](https://www.maxiv.lu.se/accelerators-beamlines/beamlines/biomax/user-access/fragmax/fragmaxapp/) |
