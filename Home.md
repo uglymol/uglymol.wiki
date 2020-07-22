@@ -23,7 +23,7 @@ use one of many
 | CCP4 | [CCP4 Cloud](https://cloud.ccp4.ac.uk/) |
 | Minor Lab, University of Virginia | [molstack](http://molstack.bioreproducibility.org/) |
 | King Abdullah University of Science and Technology | [ContaMiner](https://strube.cbrc.kaust.edu.sa/contaminer/) |
-| MAX IV Laboratory | [FragMAX project manager](https://www.maxiv.lu.se/accelerators-beamlines/beamlines/biomax/user-access/fragmax/fragmaxapp/) |
+| MAX IV Laboratory | [FragMAX project manager](https://www.maxiv.lu.se/fragmax/fragmaxapp/) |
 
 Let me know if you also use it.
 
